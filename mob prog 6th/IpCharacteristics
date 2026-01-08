@@ -1,0 +1,32 @@
+import java.net.*;
+public class IpCharacteristics{
+    public static void main(String[] args){
+
+    
+    try{
+        InetAddress address= 
+        InetAddress.getByName("127.0.0.1");
+        if(address.isAnyLocalAddress())
+        {
+            System.out.println(address,"is a local address")
+        }
+        else if(address.isLoopbackAddress())
+        {
+        System.out.println(address,"is a loopback address")
+        }
+        else if(address.isLinkLocalAddress()
+        {
+        System.out.println(address,"is a linklocal address")
+       
+    }
+    catch(UnknownHostException e)
+    {
+        System.out.println("no");
+    }
+    }
+}
+}
+
+        
+    
+   
